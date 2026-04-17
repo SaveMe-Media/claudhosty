@@ -1,0 +1,71 @@
+AI Podcast Co-Host - Transcript
+Topic: DM Setting automation tool that i developed for instagram, we monitor new followers, qualify if they have market fit, we then send a customized welcoming message to start conversations and possibly lead to a booked call
+Date: 2026-04-17 11:55:36
+==================================================
+
+[11:39:21] Hey, hey, hello, I'm Tiago, I'm talking to you.
+[11:39:27] I want to understand if you okay, that's awesome.
+[11:39:32] You are doing a really great job.
+[11:39:37] have any questions?
+[11:40:17] so let's go
+[11:40:22] I'm going to be talking about how it works, basically we had a really big challenge.
+[11:40:28] whenever we had new followers in our account we had to train
+[11:40:32] someone to pick the msaddy desk and it was a challenge.
+[11:40:37] because you have to come up with specific messages that are
+[11:40:43] Starting off with those new followers and sparking up that conversation in
+[11:40:48] a humane way at the same time interesting that doesn't sound like
+[11:40:53] you just try to be salesy, it's really challenging. So we decided...
+[11:40:58] Instead of having humans to come up with, humans, human masses.
+[11:41:03] just we thought that AI if prompted in the right way with
+[11:41:08] the correct monitoring and the correct iterations.
+[11:41:13] It could do a much better job, and I don't know why that happened.
+[11:41:18] When people, they get in DMs and they start talking to people.
+[11:41:24] that start following they became they become became they have a
+[11:41:29] big challenge on not being too salesy and that destroys the entire
+[11:41:34] conversation.
+[11:44:17] . . . .
+[11:44:22] Claudost. Claudost. Claudost.
+[11:45:18] How do I start?
+[11:45:23] You want it?
+[11:45:28] You want to turn it all this? You want to turn it all this?
+[11:45:33] to do that with all the patient and that's...
+[11:45:39] It's exactly what I can do from the half-stuff. It's exactly what the half-stuff.
+[11:45:44] Take the socks and dance when you dance your profile and start
+[11:45:49] Start following, following, start following, start following.
+[11:45:54] That's not cool, thank you.
+[11:45:59] Every time you fall, that person...
+[11:46:04] it might be your ICP so...
+[11:46:10] I would like to have a conversation with that person.
+[11:46:15] But, it tends to get a lot of fault because you see a lot of people that are on that bus.
+[11:46:20] I don't want to get in touch and, you know...
+[11:46:25] I don't want to start so many conversations that seem possible.
+[11:46:33] to keep up, it's impossible to go to the floor. So that's why the two of us are here. It's Jack.
+[11:46:37] if that will give power, it has marketing, if it does.
+[11:46:41] and you're going to send a personalized message to that person. And white...
+[11:46:46] that works, because we create it and bat it in the song that I heard.
+[11:46:51] and 80 testing for the front or different front
+[11:46:56] And you've got to follow the track position until you get a good call.
+[11:47:03] Get her, she will get a boot call so you can sell her.
+[11:47:06] your substance, your products, and that information, that data.
+[11:47:11] going back to our software and we understand that which
+[11:47:17] off this to me about a job so we can have more of those and less of the
+[11:47:22] And then we keep iterating and improving how we start conversations.
+[11:47:27] that doesn't sound so sticky. That's how we do a lot of PNZ.
+[11:47:32] we'll see in our Instagram accounts, you'll get to the same page.
+[11:47:37] Check my profile start becoming a follower and you're gonna see
+[11:47:43] See that, we're gonna see that too, we're gonna see that too.
+[11:47:58] Hello, hello.
+[11:49:50] Here we go.
+
+==================================================
+Questions Asked:
+  - What's PNZ and how does it tie into your qualification process? 
+  - When you say it's not sticky, are you finding that the initial conversations don't convert to calls, or is it more that people engage but then drop off later? 
+  - So when you're iterating on those conversation starters, what specific metrics tell you that one approach is working better than another? 
+  - Have you noticed any patterns in which types of opening messages actually get people to respond versus just being ignored? 
+  - What specific patterns have you noticed in followers who end up booking calls versus those who don't engage? 
+  - When you say "keep iterating," what's been your biggest surprise in terms of what messaging actually works versus what you thought would work? 
+  - So when you say "iterating and improving" the conversation starters, what signals are you looking at to know if a message is actually working versus falling flat? 
+  - And when someone checks out your profile after getting that initial DM - what's the conversion rate looking like from profile view to actual booked call? 
+  - So when you say you're monitoring all this activity on Instagram - the profile views, the new follows - how are you actually capturing that data? Is this through the official API or are you doing something more creative? 
+  - And I'm curious, what made Instagram the platform for this versus say LinkedIn where B2B conversations might feel more natural? 

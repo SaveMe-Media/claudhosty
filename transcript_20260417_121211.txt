@@ -1,0 +1,27 @@
+AI Podcast Co-Host - Transcript
+Topic: IG DM automation
+Date: 2026-04-17 12:12:11
+==================================================
+
+[12:10:41] Hey, this is...
+[12:10:47] Thiago and just testing if the software is gonna work properly.
+[12:10:52] So the first thing I want to talk about is why we developed this
+[12:10:57] automation system. We saw that it's...
+[12:11:02] quite replicable, so if you have the correct prompting, if you have the
+[12:11:07] correct voice and you just want to
+[12:11:12] Start a conversation without soundings.
+[12:11:17] say OC, then it's possible to have a robot to look...
+[12:11:22] almost as a human. And whenever it does
+[12:11:27] work, we can provide the feedback to the software we
+[12:11:32] is going to self-improve itself and then we
+[12:11:42] Uh, we reduce the chance of getting
+[12:11:43] those type of iterations or interactions that are not actually
+[12:11:48] generating results.
+[12:12:08] Nice
+
+==================================================
+Questions Asked:
+  - What problem were you trying to solve that existing DM tools weren't handling? 
+  - What made you realize that sounding robotic was the biggest risk with IG DM automation? 
+  - So when you say "without sounding robotic," what's the secret sauce in the prompting that actually makes people think they're talking to a real person? 
+  - When you say "self-improve," are you talking about the AI learning from which DM conversations actually convert versus the ones that fizzle out? 
